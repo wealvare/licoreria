@@ -14,7 +14,6 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
 import io.swagger.v3.oas.annotations.Operation;
-import io.swagger.v3.oas.annotations.tags.Tag;
 import licores.prueba.service.LicorService;
 import licores.prueba.service.DTO.request.LicorRequest;
 import licores.prueba.service.DTO.response.LicorResponse;
@@ -23,7 +22,6 @@ import lombok.RequiredArgsConstructor;
 @RestController
 @RequestMapping("/api/licores")
 @RequiredArgsConstructor
-@Tag(name = "Licores", description = "Gestión del catálogo y stock de licores")
 public class LicorController {
 
 	private final LicorService licorService;
